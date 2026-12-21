@@ -14,7 +14,7 @@ repos:
       - id: isort
         name: isort (python)
   - repo: https://github.com/pycqa/autoflake
-    rev: v2.3.1
+    rev: v2.4.0
     hooks:
       - id: autoflake
         args: [--remove-unused-variables]
