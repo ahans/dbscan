@@ -3,7 +3,7 @@ line-length = 88
 exclude = ["bazel-bin", "bazel-dbscan", "bazel-out", "bazel-testlogs"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "D"]
+select = ["E", "F", "W", "I", "D"]
 ignore = [
     "E203",
     "E231",
