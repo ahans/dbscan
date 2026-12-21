@@ -16,10 +16,10 @@ def dbscan_dependencies():
         http_archive,
         name = "nanobench",
         build_file = "@dbscan//third_party:nanobench.BUILD.bazel",
-        sha256 = "53a5a913fa695c23546661bf2cd22b299e10a3e994d9ed97daf89b5cada0da70",
-        strip_prefix = "nanobench-4.3.11",
+        sha256 = "a49a0ba356906ac65f54d410284696b4f5bb5c4361d8bb3792c6cafbd74f5767",
+        strip_prefix = "nanobench-4.7.0",
         urls = [
-            "https://github.com/martinus/nanobench/archive/refs/tags/v4.3.11.tar.gz",
+            "https://github.com/martinus/nanobench/archive/refs/tags/v4.7.0.tar.gz",
         ],
     )
 
