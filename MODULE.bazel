@@ -1,27 +1,27 @@
 module(name = "dbscan")
 
-bazel_dep(name = "aspect_bazel_lib", version = "2.22.2")
-bazel_dep(name = "platforms", version = "1.0.0")
-bazel_dep(name = "pybind11_bazel", version = "3.0.0")
-bazel_dep(name = "rules_cc", version = "0.2.14")
-bazel_dep(name = "rules_python", version = "1.7.0")
+bazel_dep(name = "aspect_bazel_lib", version = "2.22.5")
+bazel_dep(name = "platforms", version = "1.1.0")
+bazel_dep(name = "pybind11_bazel", version = "3.0.3")
+bazel_dep(name = "rules_cc", version = "0.2.31")
+bazel_dep(name = "rules_python", version = "2.5.2")
 
 http_archive = use_repo_rule("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
 
 http_archive(
     name = "nanobench",
     build_file = "@dbscan//third_party:nanobench.BUILD.bazel",
-    sha256 = "53a5a913fa695c23546661bf2cd22b299e10a3e994d9ed97daf89b5cada0da70",
-    strip_prefix = "nanobench-4.3.11",
+    sha256 = "a49a0ba356906ac65f54d410284696b4f5bb5c4361d8bb3792c6cafbd74f5767",
+    strip_prefix = "nanobench-4.7.0",
     urls = [
-        "https://github.com/martinus/nanobench/archive/refs/tags/v4.3.11.tar.gz",
+        "https://github.com/martinus/nanobench/archive/refs/tags/v4.7.0.tar.gz",
     ],
 )
 
 python = use_extension("@rules_python//python/extensions:python.bzl", "python")
 python.toolchain(
     is_default = True,
-    python_version = "3.10",
+    python_version = "3.12",
 )
 
 pip = use_extension(
@@ -31,7 +31,7 @@ pip = use_extension(
 )
 pip.parse(
     hub_name = "com_github_com_ahans_dbscan_pypi",
-    python_version = "3.10",
+    python_version = "3.12",
     requirements_lock = "//python:requirements_lock.txt",
 )
 use_repo(pip, "com_github_com_ahans_dbscan_pypi")
