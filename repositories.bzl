@@ -27,7 +27,7 @@ def dbscan_dependencies():
         http_archive,
         name = "pybind11",
         build_file = "@dbscan//third_party:pybind11.BUILD.bazel",
-        sha256 = "832e2f309c57da9c1e6d4542dedd34b24e4192ecb4d62f6f4866a737454c9970",
-        strip_prefix = "pybind11-2.10.4",
-        urls = ["https://github.com/pybind/pybind11/archive/refs/tags/v2.10.4.tar.gz"],
+        sha256 = "ef712655692a2e9bf7bb7874c022564a45f91d847ddee987e720cd9e28849665",
+        strip_prefix = "pybind11-3.1.0",
+        urls = ["https://github.com/pybind/pybind11/archive/refs/tags/v3.1.0.tar.gz"],
     )
